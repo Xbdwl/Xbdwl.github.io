@@ -1,0 +1,78 @@
+# Pages CMS 配置：在 https://app.pagescms.org 打开本仓库后，会按这里的定义生成后台表单
+# 文档：https://pagescms.org/docs/configuration/
+
+media:
+  input: source/img
+  output: /img
+
+content:
+  - name: posts
+    label: 文章
+    type: collection
+    path: source/_posts
+    filename: '{fields.slug}.md'
+    view:
+      fields: [title, date, categories, tags]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: 标题
+        type: string
+        required: true
+
+      - name: slug
+        label: 网址名（英文）
+        type: string
+        required: true
+        description: '只用小写字母、数字和连字符，会变成文章网址，例如 `cf-2310-div2-e`。'
+        pattern:
+          regex: '^[a-z0-9]+(-[a-z0-9]+)*$'
+          message: 只能包含小写字母、数字和连字符
+
+      - name: date
+        label: 发布日期
+        type: date
+        options:
+          time: true
+          format: 'yyyy-MM-dd HH:mm:ss'
+
+      - name: description
+        label: 摘要
+        type: text
+        description: 显示在首页卡片上的一句话，一两行就够。
+
+      - name: categories
+        label: 分类
+        type: select
+        options:
+          multiple: true
+          values: [题解, 笔记, 随笔]
+
+      - name: tags
+        label: 标签
+        type: string
+        list: true
+
+      - name: body
+        type: code
+        options:
+          format: markdown
+
+  - name: about
+    label: 关于页
+    type: file
+    path: source/about/index.md
+    fields:
+      - name: title
+        label: 页面标题
+        type: string
+      - name: body
+        type: code
+        options:
+          format: markdown
+
+settings:
+  content:
+    merge: true

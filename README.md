@@ -6,9 +6,20 @@ Hexo 8 + Butterfly 5.7 搭建的个人技术博客，部署在 **https://xbdwl.g
 
 ## 在网页上写（不用装任何东西）
 
-三种方式，按省事程度排：
+### 图形化后台（推荐，像写公众号一样）
 
-1. **网页编辑器（最省事）**：直接打开
+1. 打开 <https://app.pagescms.org> → **Sign in with GitHub**
+2. 第一次会要求安装 **Pages CMS** GitHub App：选 **Only select repositories**，只勾 `Xbdwl.github.io`，安装
+3. 进入项目后，左侧 **文章 → New entry**：填标题、网址名（英文）、日期、摘要，选分类、加标签，正文在 Markdown 编辑器里写
+4. 点 **Save** → 自动提交到 `main` → 1 分钟后网站上就有了
+
+正文编辑器支持插入图片（自动传到 `source/img/`）、代码块、公式。**关于页**也能直接在后台改。
+表单的定义在 [.pages.yml](.pages.yml)，想加字段（比如封面图）改那个文件即可。
+随时可以在 GitHub 的 **Settings → Applications** 里撤销 Pages CMS 的授权。
+
+### 不装后台，直接改文件
+
+1. **网页编辑器**：直接打开
    <https://github.com/Xbdwl/Xbdwl.github.io/new/main/source/_posts>
    文件名填 `cf-2310-div2-E.md`（英文/拼音，别用中文），内容照下面「文章格式」填，最上面那几行 `---` 里的信息别漏。
    点 **Commit changes** 提交到 `main`，1 分钟左右自动上线。
