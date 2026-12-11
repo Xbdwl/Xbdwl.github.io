@@ -4,7 +4,23 @@ Hexo 8 + Butterfly 5.7 搭建的个人技术博客，部署在 **https://xbdwl.g
 
 写的是算法竞赛题解（Codeforces / 洛谷）和学习笔记。
 
-## 写作速查
+## 在网页上写（不用装任何东西）
+
+三种方式，按省事程度排：
+
+1. **网页编辑器（最省事）**：直接打开
+   <https://github.com/Xbdwl/Xbdwl.github.io/new/main/source/_posts>
+   文件名填 `cf-2310-div2-E.md`（英文/拼音，别用中文），内容照下面「文章格式」填，最上面那几行 `---` 里的信息别漏。
+   点 **Commit changes** 提交到 `main`，1 分钟左右自动上线。
+2. **改已有文章**：仓库里进 `source/_posts/`，点文章 → 右上铅笔图标。
+3. **github.dev（网页版 VS Code）**：在仓库首页按一下 `.` 键，浏览器里打开完整编辑器，能同屏预览、批量改文件，改完 Commit 即可。手机也能用。
+
+网页写作注意：
+- 文件名只决定网址，标题写在 `title:` 里就行；
+- 不要提交 `public/`、不要动 `node_modules`（仓库里本来就没有，构建在服务器上跑）；
+- 提交后到仓库的 **Actions** 页能看到绿色的部署记录，失败会有红叉。
+
+## 写作速查（本地）
 
 ```powershell
 cd D:\Files\blog
