@@ -56,15 +56,19 @@ async function listIssues() {
 }
 
 function toSlug(title, number) {
-  let parts;
+  let text;
   try {
-    parts = require('pinyin-pro').pinyin(title, { toneType: 'none', type: 'array' });
+    text = require('pinyin-pro').pinyin(title, {
+      toneType: 'none',
+      type: 'string',
+      nonZh: 'consecutive',
+    });
   } catch {
-    parts = title.split('');
+    text = title;
   }
-  let slug = parts
-    .map((p) => p.toLowerCase().replace(/[^a-z0-9]+/g, '-'))
-    .join('-')
+  let slug = text
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
     .replace(/-+/g, '-')
     .replace(/^-|-$/g, '');
   if (!slug) slug = `post-${number}`;
