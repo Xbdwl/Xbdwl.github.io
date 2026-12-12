@@ -1,5 +1,5 @@
 ---
-title: "luogu-P1219"
+title: "luogu-P1219 [USACO1.5] 八皇后 Checker Challenge"
 date: 2026-12-12 16:19:42
 description:
 categories:
