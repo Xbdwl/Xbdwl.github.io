@@ -6,7 +6,21 @@ Hexo 8 + Butterfly 5.7 搭建的个人技术博客，部署在 **https://xbdwl.g
 
 ## 在网页上写（不用装任何东西）
 
-### 图形化后台（推荐，像写公众号一样）
+### 发一个 Issue 就是发一篇博客（最省事）
+
+1. 打开 <https://github.com/Xbdwl/Xbdwl.github.io/issues/new/choose>
+2. 标题写文章标题，正文写 Markdown（公式 `$...$`、代码块照常）
+3. 右侧 **Labels** 选 `blog`（必须），再加一个分类标签：`题解` / `笔记` / `随笔`；想要别的标签就直接写标签名（没有就先新建一个）
+4. 点 **Submit new issue** → 1 分钟后网站上就有这篇
+
+改文章：直接编辑那个 Issue，保存后自动重新发布。
+下线：把 Issue **关掉**（Close），文章消失；重新打开就再上线。
+
+> 手机 GitHub App 也能发：新建 Issue → 发布后点右上角 Labels 补上 `blog` 和分类即可。
+> 文案规则见 [.github/scripts/issue-posts.js](.github/scripts/issue-posts.js)：标题→文章标题，正文→文章内容，中文标题会自动转成拼音网址。
+> Issue 文章在每次构建时重新生成，**不要**在后台/编辑器里改它们的 `.md` 文件，会被覆盖。
+
+### 图形化后台（可选）
 
 1. 打开 <https://app.pagescms.org> → **Sign in with GitHub**
 2. 第一次会要求安装 **Pages CMS** GitHub App：选 **Only select repositories**，只勾 `Xbdwl.github.io`，安装
