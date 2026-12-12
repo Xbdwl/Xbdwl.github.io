@@ -6,5 +6,10 @@ node_modules/
 public/
 .deploy*/
 _multiconfig.yml
-# ��ʱ�ű�
+
+# 临时脚本
 _tmp-*
+
+# 编辑器残留（MarkText / Office）
+~$*.md
+.marktext/

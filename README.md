@@ -4,6 +4,23 @@ Hexo 8 + Butterfly 5.7 搭建的个人技术博客，部署在 **https://xbdwl.g
 
 写的是算法竞赛题解（Codeforces / 洛谷）和学习笔记。
 
+## 在电脑上写（MarkText + 双击发布）
+
+已经装好 [MarkText](https://www.marktext.me/)：免费、中文界面、所见即所得——标题、加粗、列表、代码块、表格都能点工具栏，不用记 Markdown 语法。
+
+| 双击 | 作用 |
+| --- | --- |
+| `new-post.cmd` | 弹框输入中文标题 → 自动生成文章并用 MarkText 打开 |
+| `publish.cmd` | 把改动提交并推到 GitHub → 1 分钟后网站更新 |
+| `preview.cmd` | 本地预览 <http://localhost:4000>（改文件自动刷新） |
+
+写作流程就三步：**双击 `new-post.cmd` → 写 → 双击 `publish.cmd`**。
+
+- 文章文件在 `source/_posts/`，文件名是标题的拼音，不用管；
+- 想换分类/标签，改文件开头那几行 `-` 下面的字（`题解` / `笔记` / `随笔`）；
+- 图片：需要配图时把图放进 `source/img/`，正文里用 `/img/文件名.png` 引用；或者干脆发 Issue 粘贴图片拿外链；
+- 想换成 Typora：改 `tools/new-post.js` 里 `findMarkText()` 的路径即可。
+
 ## 在网页上写（不用装任何东西）
 
 ### 发一个 Issue 就是发一篇博客（最省事）
